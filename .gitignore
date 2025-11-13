@@ -1,0 +1,81 @@
+# Python bytecode files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+
+# Virtual environment
+venv/
+ENV/
+env/
+venv.bak/
+venv3/
+../venv
+.env
+# Django stuff:
+*.log
+*.pot
+*.pyc
+*.pyo
+*.db
+*.sqlite3
+*.db-journal
+../backup-repo/
+backup-repo/
+# Django migrations
+*/migrations/*
+!*/migrations/__init__.py
+
+# Static files
+/static/
+
+# Media files
+/media/
+
+# Coverage reports
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# VS Code settings (if you're using VS Code)
+.vscode/
+
+# JetBrains IDE settings (e.g. PyCharm)
+.idea/
+
+# MacOS specific
+.DS_Store
+
+# Windows specific
+Thumbs.db
+Desktop.ini
+
+# Sphinx documentation
+docs/_build/
+
+# PyInstaller
+#  PyInstaller builds a folder called 'dist', which should be ignored.
+dist/
+build/
+
+# Archive files
+*.tar.gz
+*.zip
+*.tar.bz2
+
+# Miscellaneous
+*.bak
+*.swp
+*.swo
+
+# Test data and coverage files
+*.coverage
+*.cover
+*.sql
